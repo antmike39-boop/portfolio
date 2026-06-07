@@ -23,7 +23,7 @@ function Contact() {
           <div className="col-md-4 mb-4">
             <div className="contact-card">
               <span>WHATSAPP</span>
-              <h4>+234 704 960 0138</h4>
+              <h4>+234 810 655 7511</h4>
             </div>
           </div>
 

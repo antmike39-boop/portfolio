@@ -6,7 +6,7 @@ function Footer() {
         <p>© 2026 Mr Sway. All rights reserved.</p>
 
         <div className="footer-links">
-          <a href="#">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/tonysway">LinkedIn</a>
           <a href="https://github.com/antmike39-boop">GitHub</a>
           <a href="mailto:antmike39@gmail.com">Email</a>
         </div>

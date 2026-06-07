@@ -37,12 +37,12 @@ function About() {
 
             <div className="stats">
               <div>
-                <h3>1+</h3>
+                <h3>3+</h3>
                 <p>Years coding</p>
               </div>
 
               <div>
-                <h3>15+</h3>
+                <h3>50+</h3>
                 <p>Projects built</p>
               </div>
 
